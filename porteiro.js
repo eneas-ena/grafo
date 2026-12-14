@@ -178,7 +178,7 @@
     btn.disabled = true; btn.textContent = "Entrando...";
     var r = await sb.auth.signInWithPassword({ email: email, password: senha });
     btn.disabled = false; btn.textContent = "Entrar";
-    if (r.error) { err.textContent = /invalid/i.test(r.error.message || "") ? "E-mail ou senha incorretos." : "Não foi possível entrar. Confira a internet."; return; }
+    if (r.error) { err.textContent = /invalid/i.test(r.error.message || "") ? "E-mail ou senha incorretos." : "Não foi possível entrar. Confira a internet. (" + (r.error.message || r.error.name || "erro") + ")"; return; }
     try { localStorage.setItem("bispo-email", email); } catch (e) {}
     await depoisDoLogin();
     try { window.dispatchEvent(new Event("porteiro:entrou")); } catch (e) {}
