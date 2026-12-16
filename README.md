@@ -1,0 +1,27 @@
+# Grafo
+
+Editor de texto do Bispo Enéas Araújo (Igreja Vidas), no estilo do Word, que roda no navegador e no iPad.
+
+**Endereço:** https://eneas-ena.github.io/grafo
+
+## O que faz
+- Documentos com páginas, estilos, tabelas, imagens, colunas, notas, Bíblia (Inserir versículo) e exportação em Word, PDF e HTML.
+- IA para escrever, corrigir e traduzir (as respostas aparecem marcadas como geradas por IA).
+- PDFs: leitura, marca-texto e anotações.
+- Apresentações: montar slides, apresentar (inclusive no datashow com visão do pregador) e salvar em PPTX.
+- Planilhas: fórmulas em português, XLSX/CSV, ordenar, filtrar, destacar, gráficos e IA.
+- Editor de código (só para o administrador).
+- Abas com vários arquivos abertos, sincronizadas entre Mac e iPad.
+
+## Como funciona
+- Página única (`index.html`) gerada com Vite. Arquivos que só carregam quando precisam: `codigo.js` (editor de código), `pptx.js` (PowerPoint), `planilha.js` (planilhas), `pdf*.mjs` (PDF).
+- Login pelo `porteiro.js` (e-mail e senha do Supabase, sessão `bispo-auth`). Novas contas dependem da aprovação do administrador.
+- Dados no Supabase (projeto principal): tabela `grafo_documentos` e o bucket `grafo` (imagens das apresentações). Cada conta só enxerga os próprios documentos (regras de acesso no banco).
+- A IA passa pelo worker `promptflow-ia`; nenhuma chave secreta fica neste repositório (só a chave pública do Supabase, que é feita para ficar no navegador).
+- `sw.js` guarda o app no aparelho; o Grafo avisa quando há versão nova ("Atualizar agora").
+
+## Privacidade
+Os textos de cada pessoa ficam na conta dela. Ao usar a IA, só o trecho escolhido é enviado ao serviço de IA para gerar a resposta. Pedidos sobre dados: eneaspr+vidas@gmail.com.
+
+## Publicação
+Arquivos enviados pela interface web do GitHub. A versão aparece no topo do app (ex.: v0.20.2) e no nome do cache em `sw.js`.

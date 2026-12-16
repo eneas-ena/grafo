@@ -79,7 +79,7 @@
       '<div id="porteiroSenha2Cx" hidden><label for="porteiroSenha2">Repita a senha</label><input id="porteiroSenha2" type="password" autocomplete="new-password"></div>' +
       '<button type="submit" id="porteiroBtn">Entrar</button>' +
       '<div class="erro" id="porteiroErro">' + esc(msg || "") + "</div>" +
-      (APROVACAO ? '<div class="dica" id="porteiroDica">Esqueceu a senha? Fale com o Bispo Enéas.</div>' : "") +
+      (APROVACAO ? '<div class="dica" id="porteiroDica">Esqueceu a senha? Fale com o Bispo Enéas.</div><div class="dica" style="font-size:11px;opacity:.85;margin-top:6px">Privacidade: os seus textos ficam guardados na sua conta e só você tem acesso a eles. Quando você usa a IA, o trecho escolhido é enviado ao serviço de IA só para gerar a resposta. Para pedir a exclusão dos seus dados: eneaspr+vidas@gmail.com</div>' : "") +
       (VERSAO ? '<div class="ver">v' + esc(VERSAO) + "</div>" : "") +
       "</form>";
     (document.body || document.documentElement).appendChild(d);
