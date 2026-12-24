@@ -8640,7 +8640,7 @@ class PDFViewer {
         for (let pageNum = 2; pageNum <= pagesCount; ++pageNum) {
           const promise = pdfDocument.getPage(pageNum).then(pdfPage => {
             const pageView = this._pages[pageNum - 1];
-            if (!pageView.pdfPage) {
+            if (pageView && !pageView.pdfPage) { // Grafo: o PDF pode ter sido fechado enquanto as páginas carregavam
               pageView.setPdfPage(pdfPage);
             }
             if (--getPagesLeft === 0) {

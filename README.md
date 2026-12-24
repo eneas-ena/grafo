@@ -7,7 +7,8 @@ Editor de texto do Bispo Enéas Araújo (Igreja Vidas), no estilo do Word, que r
 ## O que faz
 - Documentos com páginas, estilos, tabelas, imagens, colunas, notas, Bíblia (Inserir versículo) e exportação em Word, PDF e HTML.
 - IA para escrever, corrigir e traduzir (as respostas aparecem marcadas como geradas por IA).
-- PDFs: leitura, marca-texto e anotações.
+- PDFs: leitura, marca-texto, anotações, páginas (inserir, excluir, girar, mover, juntar) e impressão. Ficam em "Meus documentos" e na nuvem (balde `grafo`, pasta `<usuário>/pdfs/`), sincronizando entre aparelhos.
+- Configurar página e texto: margens, fonte, tamanho, entrelinhas, alinhamento, espaço e recuo; "Salvar como meu padrão" faz todo documento novo nascer assim (guardado na conta, vale no Mac e no iPad).
 - Apresentações: montar slides, apresentar (inclusive no datashow com visão do pregador) e salvar em PPTX.
 - Planilhas: fórmulas em português, XLSX/CSV, ordenar, filtrar, destacar, gráficos e IA.
 - Editor de código (só para o administrador).
@@ -16,7 +17,7 @@ Editor de texto do Bispo Enéas Araújo (Igreja Vidas), no estilo do Word, que r
 ## Como funciona
 - Página única (`index.html`) gerada com Vite. Arquivos que só carregam quando precisam: `codigo.js` (editor de código), `pptx.js` (PowerPoint), `planilha.js` (planilhas), `pdf*.mjs` (PDF).
 - Login pelo `porteiro.js` (e-mail e senha do Supabase, sessão `bispo-auth`). Novas contas dependem da aprovação do administrador.
-- Dados no Supabase (projeto principal): tabela `grafo_documentos` e o bucket `grafo` (imagens das apresentações). Cada conta só enxerga os próprios documentos (regras de acesso no banco).
+- Dados no Supabase (projeto principal): tabela `grafo_documentos` e o bucket `grafo` (imagens das apresentações e os PDFs). Cada conta só enxerga os próprios documentos (regras de acesso no banco).
 - A IA passa pelo worker `promptflow-ia`; nenhuma chave secreta fica neste repositório (só a chave pública do Supabase, que é feita para ficar no navegador).
 - `sw.js` guarda o app no aparelho; o Grafo avisa quando há versão nova ("Atualizar agora").
 
