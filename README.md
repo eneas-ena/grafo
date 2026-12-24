@@ -9,6 +9,7 @@ Editor de texto do Bispo Enéas Araújo (Igreja Vidas), no estilo do Word, que r
 - IA para escrever, corrigir e traduzir (as respostas aparecem marcadas como geradas por IA).
 - PDFs: leitura, marca-texto, anotações, páginas (inserir, excluir, girar, mover, juntar) e impressão. Ficam em "Meus documentos" e na nuvem (balde `grafo`, pasta `<usuário>/pdfs/`), sincronizando entre aparelhos.
 - Livros: capítulos em ordem, folha de rosto, sumário, medidas da gráfica (tamanho final, margens interna/externa, sangria, área de segurança, marcas de corte) e "Preparar para gráfica", que gera o PDF com sangria, margens espelhadas, TrimBox/BleedBox e páginas até múltiplo de 4.
+- Arquivos de fora (.docx, .xlsx, .pptx): ao abrir, o Grafo avisa o que o arquivo tem e ele não guarda (macros, tabela dinâmica, comentários, gráficos, controle de alterações, fórmulas desconhecidas…) e lembra disso ao salvar no mesmo formato.
 - Configurar página e texto: margens, fonte, tamanho, entrelinhas, alinhamento, espaço e recuo; "Salvar como meu padrão" faz todo documento novo nascer assim (guardado na conta, vale no Mac e no iPad).
 - Apresentações: montar slides, apresentar (inclusive no datashow com visão do pregador) e salvar em PPTX.
 - Planilhas: fórmulas em português, XLSX/CSV, ordenar, filtrar, destacar, gráficos e IA.
