@@ -8,6 +8,9 @@ Editor de texto do Bispo Enéas Araújo (Igreja Vidas), no estilo do Word, que r
 - Documentos com páginas, estilos, tabelas, imagens, colunas, notas, Bíblia (Inserir versículo) e exportação em Word, PDF e HTML.
 - IA para escrever, corrigir e traduzir (as respostas aparecem marcadas como geradas por IA).
 - Todo texto que a IA escreve (sermão, estudo de célula, devocional, aula, reescrita, conversa) segue o Perfil Teológico do Bispo (Prompt Mestre nº 001, v1.0), fixo no código em `PERFIL_TEOLOGICO` (src/ia.js). Nos Ajustes da IA só entram acréscimos.
+- Revisão doutrinária (aba IA): marca, só na tela, os trechos que não batem com o Perfil Teológico (texto completo em src/prompt-mestre.js); o autor decide se deixa assim ou altera.
+- Reduzir / ampliar (aba IA): ajusta o texto em % mantendo títulos, pontos, frases de impacto e versículos.
+- Mover texto marcado: arrastar com o mouse; no iPad, alça ✥ para arrastar com o dedo ou a caneta (ou tocar na alça e depois no destino); ⌥⇧↑/↓ sobe e desce o parágrafo.
 - PDFs: leitura, marca-texto, anotações, páginas (inserir, excluir, girar, mover, juntar) e impressão. Ficam em "Meus documentos" e na nuvem (balde `grafo`, pasta `<usuário>/pdfs/`), sincronizando entre aparelhos.
 - Livros: capítulos em ordem, folha de rosto, sumário, medidas da gráfica (tamanho final, margens interna/externa, sangria, área de segurança, marcas de corte) e "Preparar para gráfica", que gera o PDF com sangria, margens espelhadas, TrimBox/BleedBox e páginas até múltiplo de 4.
 - Arquivos de fora (.docx, .xlsx, .pptx): ao abrir, o Grafo avisa o que o arquivo tem e ele não guarda (macros, tabela dinâmica, comentários, gráficos, controle de alterações, fórmulas desconhecidas…) e lembra disso ao salvar no mesmo formato.
